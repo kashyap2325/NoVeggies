@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp">
+
+    <TextView
+        android:id="@+id/txtname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        tools:ignore="InvalidId"
+        android:hint="item name"
+        android:layout_marginTop="5dp"
+
+        android:textSize="20dp" />
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+ 
+    android:layout_margin="10dp"
+    android:layout_gravity="center">
+
+    <ImageView
+        android:id="@+id/cartimg"
+        android:layout_width="100dp"
+        android:layout_height="80dp"
+    android:scaleType="fitXY"
+        android:src="@drawable/ic_launcher_background"
+        tools:ignore="InvalidId" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginLeft="10dp">
+
+        <TextView
+            android:id="@+id/txtprice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:hint="text rate"
+            tools:ignore="InvalidId"
+            android:textSize="20dp"
+            />
+        <TextView
+            android:id="@+id/txtqty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:hint="text qty"
+
+            android:textSize="20dp"/>
+        <TextView
+            android:id="@+id/txttotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:hint="text total amount"
+
+            android:textSize="20dp"/>
+    </LinearLayout>
+</LinearLayout>
+</LinearLayout>
